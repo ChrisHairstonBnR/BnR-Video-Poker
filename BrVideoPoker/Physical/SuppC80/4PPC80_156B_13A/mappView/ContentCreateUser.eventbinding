@@ -25,20 +25,6 @@
       </Operand>
       <EventHandler condition="newValue = TRUE">
         <Sequence>
-          <Step order="0">
-            <Action>
-              <Target xsi:type="widgets.brease.TextInput.Action" contentRefId="ContentCreateUser" widgetRefId="TextInput_Username">
-                <Method xsi:type="widgets.brease.TextInput.Action.SetValue" value="" />
-              </Target>
-            </Action>
-          </Step>
-          <Step order="1">
-            <Action>
-              <Target xsi:type="widgets.brease.Password.Action" contentRefId="ContentCreateUser" widgetRefId="Password1">
-                <Method xsi:type="widgets.brease.Password.Action.SetValue" value="" />
-              </Target>
-            </Action>
-          </Step>
           <Step order="4">
             <Action>
               <Target xsi:type="clientSystem.Action">
@@ -50,6 +36,27 @@
             <Action>
               <Target xsi:type="opcUa.NodeAction" refId="::UserSys:CMD_UserCreationDone">
                 <Method xsi:type="opcUa.NodeAction.SetValueBool" value="false" />
+              </Target>
+            </Action>
+          </Step>
+        </Sequence>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_6">
+      <Source xsi:type="clientSystem.Event" event="DialogClosed" />
+      <EventHandler condition="dialogId = &quot;DialogCreateUser&quot;">
+        <Sequence>
+          <Step order="0">
+            <Action>
+              <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gUsernameInput">
+                <Method xsi:type="opcUa.NodeAction.SetValueString" value="" />
+              </Target>
+            </Action>
+          </Step>
+          <Step order="1">
+            <Action>
+              <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gPasswordInput">
+                <Method xsi:type="opcUa.NodeAction.SetValueString" value="" />
               </Target>
             </Action>
           </Step>
