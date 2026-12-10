@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <?AutomationStudio WorkingVersion="6.7" FileVersion="4.9"?>
 <Hardware xmlns="http://br-automation.co.at/AS/Hardware">
-  <Module Name="4PPC80_156B_13A" Type="4PPC80.156B-13A" Version="1.4.0.0">
+  <Module Name="4PPC80_156B_13A" Type="4PPC80.156B-13A" Version="1.4.0.2">
     <Connector Name="IF2">
       <Parameter ID="AssignedOperatingSystem" Value="ARemb" />
       <Parameter ID="ActivateDevice" Value="1" />
@@ -23,6 +23,7 @@
     <Parameter ID="ConfigurationID" Value="BrVideoPoker_Sim" />
     <Parameter ID="Simulation" Value="1" />
     <Parameter ID="EnableDebugger" Value="1" />
+    <Parameter ID="ActivateEncryption" Value="0" />
     <Group ID="FileDevice1" />
     <Parameter ID="FileDeviceName1" Value="USER" />
     <Parameter ID="FileDevicePath1" Value="USER_PATH" />

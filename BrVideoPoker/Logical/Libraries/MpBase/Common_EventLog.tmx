@@ -3,7 +3,7 @@
   <header creationtool="B&amp;R Automation Studio" creationtoolversion="4.2" datatype="unknown" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX">
     <note>Do not change anything in this file, else the tmx-file will not be recognized as a valid system text anymore</note>
     <prop type="x-BR-TS:Namespace">BR/EventLog</prop>
-    <prop type="x-BR-TS:systemtextsig">BF5a7dq1HQHPwp22xewCkWfiD66yjQRCJRUdbTH2aonAG7TVkAspFZnPIguzy2fMlRH7B9X7BFjo7WPNWwpdZJHHYpeRAy40PjJQIoh9+SEx+/+iRVGCebVUzLhlaBet9JmEMt5BToy02OWQS3/1795iBbo9fVVdbnJnhI38m58=</prop>
+    <prop type="x-BR-TS:systemtextsig">MOdih0kE+nntVGNELdWoa5x6JHb54Rtlk1vykFrrc0omDkW0m6MxgciaANOT9qigvAuxn3nSda5Ho3uFZdKR1Eb4KYOMguEHdDkhavFT2KpdRVzCJN+rArO2bTbd9RNslpc3RJd9HDZKZHGzbglxRTLqfVm+27dzP7tMqMeu/Tg=</prop>
   </header>
   <body>
     <tu tuid="1083180007">
@@ -860,6 +860,14 @@
       </tuv>
       <tuv xml:lang="de">
         <seg>Ungültige Taskklasse #{2} ausgewählt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="-1064239087">
+      <tuv xml:lang="en">
+        <seg>All data object name indices are exhausted</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Alle Indizes für Datenobjekt-Namen sind vergeben.</seg>
       </tuv>
     </tu>
   </body>

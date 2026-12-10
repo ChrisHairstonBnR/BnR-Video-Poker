@@ -1,6 +1,6 @@
 
 TYPE
-    MpUserXErrorEnum : 
+    MpUserXErrorEnum :
         ( (* Error numbers of library MpUserX *)
         mpUSERX_NO_ERROR := 0, (* No error *)
         mpUSERX_ERR_ACTIVATION := -1064239103, (* Could not create component [Error: 1, 0xC0910001] *)
@@ -58,6 +58,7 @@ TYPE
         mpUSERX_ERR_SESSION_LIMIT := -1064144840, (* User session limit reached. Login currently not possible [Error: 28728, 0xC0927038] *)
         mpUSERX_ERR_DELETE_BR_ROLE := -1064144839, (* BR system role cannot be deleted [Error: 28729, 0xC0927039] *)
         mpUSERX_WRN_IMPORT_FILE_FORMAT := -2137886662, (* Invalid import file format [Warning: 28730, 0x8092703A] *)
-        mpUSERX_WRN_IMPORT_DATA := -2137886661 (* Import warning for {2:Section} [Warning: 28731, 0x8092703B] *)
+        mpUSERX_WRN_IMPORT_DATA := -2137886661, (* Import warning for {2:Section} [Warning: 28731, 0x8092703B] *)
+        mpUSERX_WRN_NO_ADMIN_USER := -2137886660 (* No user with administrator role exists [Warning: 28732, 0x8092703C] *)
         );
 END_TYPE
