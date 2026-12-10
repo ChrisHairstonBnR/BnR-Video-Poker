@@ -25,6 +25,13 @@
       </Operand>
       <EventHandler condition="newValue = TRUE">
         <Sequence>
+          <Step order="0">
+            <Action>
+              <Target xsi:type="clientSystem.Action">
+                <Method xsi:type="clientSystem.Action.Login" userName="=user" password="=pass" />
+              </Target>
+            </Action>
+          </Step>
           <Step order="4">
             <Action>
               <Target xsi:type="clientSystem.Action">
